@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Juris favicon">
+  <rect width="64" height="64" rx="16" fill="#101820"/>
+  <path d="M18 42h28v5H18z" fill="#d8b46a"/>
+  <path d="M24 18h16c3.3 0 6 2.7 6 6v16H24c-3.3 0-6-2.7-6-6V24c0-3.3 2.7-6 6-6z" fill="#e8dfcf"/>
+  <path d="M25 27h14M25 33h12" stroke="#101820" stroke-width="3" stroke-linecap="round"/>
+</svg>

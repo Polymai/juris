@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node POLYMAI_CHECKS.cjs)",
+      "Bash(node --check js/router.js)",
+      "Bash(node --check js/ui/shell.js)",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('registry.json','utf8'\\)\\); console.log\\('registry json ok'\\)\")",
+      "Bash(node --check js/main.js)",
+      "Bash(node --check js/services/aiService.js)",
+      "Bash(node --check js/ui/companyCheckView.js)",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('data/schema.json','utf8'\\)\\); JSON.parse\\(require\\('fs'\\).readFileSync\\('registry.json','utf8'\\)\\); console.log\\('json ok'\\)\")",
+      "Bash(node POLYMAI_SUPABASE_CONTRACT_CHECK.cjs)"
+    ]
+  }
+}
